@@ -1,6 +1,6 @@
 # dCoder — Inglés técnico para developers
 
-Live: https://noemifagerstromlinck.github.io/syntax-english-platform/
+Live: https://dcoding.org/
 
 Professional English development workspace for IT professionals: student dashboard, sprint workspace, competency profile, tutor sessions, interview lab and student profile.
 
