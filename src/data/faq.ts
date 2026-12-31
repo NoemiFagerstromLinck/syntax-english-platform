@@ -21,10 +21,10 @@ export type FaqItem = {
 export const publicFaq: FaqItem[] = [
   {
     id: "what",
-    question: "¿Qué es dCoder?",
+    question: "¿Qué es dcoding?",
     answer:
-      "dCoder es una plataforma para entrenar el inglés que se usa en el trabajo: explicar decisiones, dejar comentarios en un PR y pasar entrevistas técnicas. Se practica en sprints de cinco días, con retos que se parecen a tu día a día.",
-    keywords: ["que es", "plataforma", "dcoder", "sirve", "hace"],
+      "dcoding es una plataforma para entrenar el inglés que se usa en el trabajo: explicar decisiones, dejar comentarios en un PR y pasar entrevistas técnicas. Se practica en sprints de cinco días, con retos que se parecen a tu día a día.",
+    keywords: ["que es", "plataforma", "dcoding", "sirve", "hace"],
     link: { label: "Ver el programa", href: "#programa" },
   },
   {

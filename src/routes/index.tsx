@@ -8,9 +8,9 @@ import { LEVELS } from "@/data/platform";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "dCoder — Inglés técnico para developers" },
-      { name: "description", content: "dCoder entrena el inglés real de tu trabajo: sprints de 5 días, práctica escrita y oral, y feedback 1:1." },
-      { property: "og:title", content: "dCoder — Inglés técnico para developers" },
+      { title: "dcoding — Inglés técnico para developers" },
+      { name: "description", content: "dcoding entrena el inglés real de tu trabajo: sprints de 5 días, práctica escrita y oral, y feedback 1:1." },
+      { property: "og:title", content: "dcoding — Inglés técnico para developers" },
       { property: "og:description", content: "Tu inglés técnico, al nivel de tu código." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -36,7 +36,7 @@ const week = [
 
 function Brand({ full = false }: { full?: boolean }) {
   return (
-    <Link to="/" className="flex items-center" aria-label="dCoder, inicio">
+    <Link to="/" className="flex items-center" aria-label="dcoding, inicio">
       <Logo variant={full ? "full" : "header"} className={full ? "h-14" : "h-9"} />
     </Link>
   );
@@ -82,7 +82,7 @@ function Landing() {
               El inglés que tu <span className="text-comm">carrera</span> ya te está pidiendo.
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              dCoder entrena el inglés real de tu trabajo: defender una decisión técnica, dejar un buen comentario en un PR, pasar una entrevista sin quedarte en blanco. Cinco días a la semana, con un objetivo concreto y feedback de verdad.
+              dcoding entrena el inglés real de tu trabajo: defender una decisión técnica, dejar un buen comentario en un PR, pasar una entrevista sin quedarte en blanco. Cinco días a la semana, con un objetivo concreto y feedback de verdad.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link
@@ -165,7 +165,7 @@ function Landing() {
                 Hay un momento que se repite: tienes la respuesta, sabes explicarla en tu idioma y aun así te quedas en silencio en la reunión. No falta conocimiento; falta haberlo practicado en el contexto donde importa.
               </p>
               <p>
-                dCoder existe para cerrar esa brecha. Lleva el inglés al terreno real del desarrollo, con retos que se parecen a tu día a día y feedback que puedes aplicar al día siguiente.
+                dcoding existe para cerrar esa brecha. Lleva el inglés al terreno real del desarrollo, con retos que se parecen a tu día a día y feedback que puedes aplicar al día siguiente.
               </p>
               <p className="border-l-2 border-comm pl-4 font-display text-xl leading-snug text-foreground">
                 Tu inglés no necesita ser perfecto. Necesita servirte.
@@ -339,7 +339,7 @@ function Landing() {
               Entrar
             </Link>
           </nav>
-          <p className="text-xs text-muted-foreground">© 2026 dCoder</p>
+          <p className="text-xs text-muted-foreground">© 2026 dcoding</p>
         </div>
       </footer>
 

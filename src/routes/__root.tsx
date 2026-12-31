@@ -84,10 +84,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "dCoder — Inglés técnico para developers" },
+      { title: "dcoding — Inglés técnico para developers" },
       { name: "description", content: "Inglés técnico para developers: sprints de 5 días, práctica escrita y oral, y feedback 1:1." },
-      { name: "author", content: "dCoder" },
-      { property: "og:title", content: "dCoder — Inglés técnico para developers" },
+      { name: "author", content: "dcoding" },
+      { property: "og:title", content: "dcoding — Inglés técnico para developers" },
       { property: "og:description", content: "Entrena la comunicación técnica que tu carrera ya te está pidiendo." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

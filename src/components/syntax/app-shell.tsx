@@ -21,7 +21,7 @@ const nav = [
 
 function Brand() {
   return (
-    <Link to="/dashboard" className="flex items-center rounded-md" aria-label="dCoder">
+    <Link to="/dashboard" className="flex items-center rounded-md" aria-label="dcoding">
       <Logo />
     </Link>
   );

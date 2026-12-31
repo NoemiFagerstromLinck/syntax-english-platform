@@ -40,8 +40,8 @@ function BeeAvatar({ className, imageClassName }: { className?: string; imageCla
   const base = import.meta.env.BASE_URL;
   return (
     <span className={cn("grid shrink-0 place-items-center rounded-full bg-comm-soft", className)}>
-      <img src={`${base}brand/dcoder-mark.png`} alt="" className={cn("hidden w-auto dark:block", imageClassName)} />
-      <img src={`${base}brand/dcoder-mark-paper.png`} alt="" className={cn("block w-auto dark:hidden", imageClassName)} />
+      <img src={`${base}brand/dcoding-mark.png`} alt="" className={cn("hidden w-auto dark:block", imageClassName)} />
+      <img src={`${base}brand/dcoding-mark-paper.png`} alt="" className={cn("block w-auto dark:hidden", imageClassName)} />
     </span>
   );
 }
@@ -154,13 +154,13 @@ export function FaqChat({ variant }: { variant: "public" | "app" }) {
       {open ? (
         <section
           role="dialog"
-          aria-label="Preguntas frecuentes de dCoder"
+          aria-label="Preguntas frecuentes de dcoding"
           className="animate-rise flex w-[min(380px,calc(100vw-2.5rem))] flex-col overflow-hidden rounded-2xl border border-hairline bg-surface shadow-[0_30px_70px_-30px_rgba(0,0,0,0.85)]"
         >
           <header className="flex items-center gap-3 border-b border-hairline px-4 py-3">
             <BeeAvatar className="size-9" imageClassName="h-5" />
             <div className="min-w-0 flex-1">
-              <p className="truncate text-sm font-medium text-foreground">Asistente dCoder</p>
+              <p className="truncate text-sm font-medium text-foreground">Asistente dcoding</p>
               <p className="text-[11px] text-muted-foreground">Preguntas frecuentes</p>
             </div>
             <button

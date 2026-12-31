@@ -7,9 +7,9 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/dashboard")({
   head: () => ({
     meta: [
-      { title: "Dashboard — dCoder" },
+      { title: "Dashboard — dcoding" },
       { name: "description", content: "Your current sprint, upcoming tutor sessions, learning objectives and professional communication pathway." },
-      { property: "og:title", content: "Dashboard — dCoder" },
+      { property: "og:title", content: "Dashboard — dcoding" },
       { property: "og:description", content: "Track your sprint, tutor sessions and professional English communication pathway." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
